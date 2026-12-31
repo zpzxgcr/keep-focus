@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <path id="graphite-tile" fill="#171A21"
+        d="M 390 100 H 634 C 730 100 778 100 822 122 C 857 139.5 884.5 167 902 202 C 924 246 924 294 924 390 V 634 C 924 730 924 778 902 822 C 884.5 857 857 884.5 822 902 C 778 924 730 924 634 924 H 390 C 294 924 246 924 202 902 C 167 884.5 139.5 857 122 822 C 100 778 100 730 100 634 V 390 C 100 294 100 246 122 202 C 139.5 167 167 139.5 202 122 C 246 100 294 100 390 100 Z"/>
+  <g id="paragraph" fill="#525967">
+    <rect id="previous-line" x="292" y="336" width="384" height="32" rx="16"/>
+    <rect id="next-line" x="292" y="656" width="288" height="32" rx="16"/>
+  </g>
+  <g id="reading-focus">
+    <rect id="focus-frame" x="234" y="434" width="556" height="156" rx="34"
+          fill="none" stroke="#FFF176" stroke-width="20"/>
+    <rect id="current-line" x="292" y="494" width="440" height="36" rx="18" fill="#FFF176"/>
+  </g>
+</svg>
