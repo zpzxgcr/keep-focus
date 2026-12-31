@@ -11,7 +11,7 @@
     <meta property="og:image" content="https://zpzxgcr.github.io/keep-focus/icon.png">
     <link rel="icon" type="image/svg+xml" href="./keep-focus.svg">
     <title>Keep Focus · Mac 上的专注阅读工具</title>
-    <script type="module" crossorigin src="./assets/index-DQuIznSk.js"></script>
+    <script type="module" crossorigin src="./assets/index-D99dOHyh.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-WPZtaDZB.css">
   </head>
   <body>
@@ -51,15 +51,15 @@
           </div>
           <small class="compat">macOS 12 或更高版本 · Apple 芯片（M 系列）</small>
         </div>
-        <section class="demo" data-mode="smart" id="demo" aria-label="四种阅读方式的网页演示">
+        <section class="demo" data-mode="manual" id="demo" aria-label="四种阅读方式的网页演示">
           <div class="bar">
             <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
             <strong>控制面板</strong>
             <button class="theme" type="button" aria-label="切换到深色预览" title="切换到深色预览"><svg class="ic"><use href="#moon"/></svg></button>
           </div>
           <div class="tabs" role="group" aria-label="切换阅读方式">
-            <button type="button" data-tab="manual" aria-pressed="false"><svg class="ic"><use href="#manual"/></svg>手动聚焦</button>
-            <button type="button" data-tab="smart" aria-pressed="true"><svg class="ic"><use href="#smart"/></svg>智能段落</button>
+            <button type="button" data-tab="manual" aria-pressed="true"><svg class="ic"><use href="#manual"/></svg>手动聚焦</button>
+            <button type="button" data-tab="smart" aria-pressed="false"><svg class="ic"><use href="#smart"/></svg>智能段落</button>
             <button type="button" data-tab="ruler" aria-pressed="false"><svg class="ic"><use href="#ruler"/></svg>阅读尺</button>
             <button type="button" data-tab="window" aria-pressed="false"><svg class="ic"><use href="#window"/></svg>窗口专注</button>
           </div>
@@ -77,8 +77,8 @@
                 <button class="article-target" type="button" aria-label="聚焦正文"></button>
               </article>
               <button class="aside" type="button" aria-label="聚焦相关阅读"><b>相关阅读</b><i></i><i></i><i></i></button>
-              <div class="shade" aria-hidden="true"></div>
-              <div class="stain" aria-hidden="true"></div>
+              <div class="shade" aria-hidden="true" hidden></div>
+              <div class="stain" aria-hidden="true" hidden></div>
               <div class="guide" hidden></div>
               <div class="cursor" hidden aria-hidden="true"></div>
               <div class="floating" hidden>
@@ -93,10 +93,10 @@
           </div>
           <div class="options">
             <div class="palette"><span>高亮底色</span><div class="swatches" role="group" aria-label="选择颜色"></div><button class="reset" type="button"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1.4 7"/></svg>恢复默认</button></div>
-            <div class="style-choice"><span>样式</span><div class="switch" role="group" aria-label="设置样式"></div><button class="more" type="button" aria-expanded="false">更多设置</button></div>
+            <div class="style-choice" hidden><span>样式</span><div class="switch" role="group" aria-label="设置样式"></div><button class="more" type="button" aria-expanded="false">更多设置</button></div>
             <div class="sliders"></div>
           </div>
-          <div class="hint"><svg class="ic"><use href="#pointer"/></svg><span id="hint" role="status">在文字上移动鼠标，试试逐行聚焦</span></div>
+          <div class="hint"><svg class="ic"><use href="#pointer"/></svg><span id="hint" role="status">可随时拖选文字，按 Esc 清除</span></div>
         </section>
       </main>
       <img class="hills" src="./dawn.svg" alt="" aria-hidden="true">

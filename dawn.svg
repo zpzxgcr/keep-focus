@@ -23,7 +23,7 @@
   <g id="wood">
    <use href="#grove"/><use href="#grove" transform="translate(74 32) scale(.58)"/><use href="#grove" transform="translate(116 12) scale(.88)"/><use href="#grove" transform="translate(172 28) scale(.64)"/>
   </g>
- 
+
  </defs>
  <path fill="url(#sky)" d="M0 0h1600v640H0z"/>
  <ellipse cx="723" cy="478" rx="480" ry="364" fill="url(#glow)"/>
